@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Enquiry Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .form-container {
+            max-width: 400px;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input[type="text"], input[type="email"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        .buttons {
+            text-align: center;
+        }
+        .output {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Event Enquiry Form</h2>
+        <form id="enquiryForm">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="event">Interested Event:</label>
+            <select id="event" required>
+                <option value="Charity Run 2024">Charity Run 2024</option>
+                <option value="Community Sports">Community Sports</option>
+            </select>
+
+            <label>Category of Enquiry:</label>
+            <input type="checkbox" id="activities" name="category">Event Activities
+            <input type="checkbox" id="fees" name="category">Registration Fees
+            <input type="checkbox" id="rules" name="category">Rules & Guidelines
+
+            <label for="details">Detailed Enquiry:</label>
+            <textarea id="details" rows="4" placeholder="Type here..."></textarea>
+
+            <div class="buttons">
+                <button type="button" onclick="submitForm()">Submit</button>
+                <button type="reset">Cancel</button>
+            </div>
+        </form>
+
+        <div id="output" class="output"></div>
+    </div>
+
+    <script>
+        function submitForm() {
+            // Get form data
+            const fullName = document.getElementById('fullName').value;
+            const email = document.getElementById('email').value;
+            const event = document.getElementById('event').value;
+            const details = document.getElementById('details').value;
+
+            // Display output
+            const output = document.getElementById('output');
+            output.innerHTML = `
+                <h3>Congratulation...!!!</h3>
+                <p><strong>Name:</strong> ${fullName}</p>
+                <p><strong>Email:</strong> ${email}</p>
+                <p><strong>Interested Event:</strong> ${event}</p>
+                <p><strong>Detailed Enquiry:</strong> ${details ? details : 'No additional details provided'}</p>
+            `;
+        }
+    </script>
+
+</body>
+</html>

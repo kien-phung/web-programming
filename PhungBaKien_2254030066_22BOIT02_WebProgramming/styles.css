@@ -1,0 +1,522 @@
+/* General Styles */
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-image: url('Image/background.jpg'); /* Replace with the path to your background image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Makes the background image fixed while scrolling */
+    color: #333;
+
+}
+
+.confirmation-container {
+    background-color: #ffffff; 
+    border-radius: 10px; 
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    max-width: 600px; 
+    margin: auto; 
+}
+
+h2 {
+    text-align: center; 
+    color: #34A853; 
+}
+
+p {
+    font-size: 1.1rem; 
+    margin: 10px 0; 
+}
+
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.logo {
+    width: 200px; /* Adjust the size as needed */
+    height: auto;
+    max-width: 100%;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center; /* Center the search bar */
+    margin: 20px 0; /* Add some margin for spacing */
+}
+
+.search-bar {
+    width: 70px; /* Set a shorter width for the search bar */
+    padding: 12px 20px; /* Add padding for better spacing */
+    border: 2px solid #34A853; /* Match the border color to your theme */
+    border-radius: 25px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Enhanced shadow */
+    font-size: 16px; /* Font size for the input */
+    outline: none; /* Remove default outline */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+.search-bar::placeholder {
+    color: #aaa; /* Placeholder text color */
+}
+
+.search-bar:focus {
+    border-color: #28a745; /* Darker green on focus */
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.5); /* Glow effect on focus */
+}
+
+.search-button {
+    padding: 12px 20px; /* Padding for the button */
+    margin-left: 10px; /* Space between input and button */
+    border: none; /* Remove border */
+    border-radius: 25px; /* Rounded corners */
+    background: linear-gradient(45deg, #34A853, #4CAF50); /* Gradient background */
+    color: white; /* Text color */
+    font-size: 16px; /* Font size for the button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background 0.3s ease, transform 0.2s ease; /* Smooth transition */
+}
+
+.search-button:hover {
+    background: linear-gradient(45deg, #28a745, #34A853); /* Darker gradient on hover */
+    transform: scale(1.05); /* Slightly grow on hover */
+}
+
+
+header {
+    background-image: url('Image/wp2586588.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+    border-radius: 20px; /* Bo góc cho header */
+    transition: all 0.3s ease-in-out; /* Thêm transition cho hover */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Thêm bóng đổ nhẹ */
+}
+
+header:hover {
+    background-color: rgba(0, 0, 0, 0.6); /* Làm tối nền khi hover */
+    border-radius: 30px; /* Tăng bo góc khi hover */
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3); /* Tăng bóng đổ khi hover */
+}
+
+h1 {
+    font-size: 3em;
+    text-align: center;
+    background: linear-gradient(45deg, #ff6f61, #ffcc00, #4CAF50);
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text; /* For Safari compatibility */
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+}
+
+
+/* Nav container with background color and styling */
+nav {
+    background: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    margin: 30px auto; /* Centers the nav bar */
+}
+
+
+.form-container {
+    background-color: #ffffff; /* White background for form */
+    border-radius: 10px; /* Rounded corners */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 600px; /* Max width for the form */
+    margin: auto; /* Center the form */
+}
+
+h2 {
+    text-align: center; /* Center the heading */
+    color: #34A853; /* Green color for heading */
+}
+
+.form-group {
+    margin-bottom: 15px; /* Space between form groups */
+}
+
+label {
+    display: block; /* Labels on their own line */
+    margin-bottom: 5px; /* Space below labels */
+    font-weight: bold; /* Bold labels */
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%; /* Full width */
+    padding: 10px; /* Inner padding */
+    border: 1px solid #ccc; /* Border */
+    border-radius: 5px; /* Rounded corners */
+    box-sizing: border-box; /* Includes padding in width */
+    font-size: 1rem; /* Font size */
+    transition: border 0.3s; /* Transition for border color */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #34A853; /* Change border color on focus */
+    outline: none; /* Remove outline */
+}
+
+.checkbox-group {
+    display: flex; /* Display checkboxes in a row */
+    gap: 20px; /* Space between checkboxes */
+}
+
+.form-group.buttons {
+    display: flex; /* Display buttons in a row */
+    justify-content: center; /* Center the buttons */
+    gap: 15px; /* Space between buttons */
+}
+
+button {
+    background: linear-gradient(45deg, #34A853, #4CAF50); /* Green gradient */
+    color: #ffffff; /* White text color */
+    font-size: 1rem; /* Font size */
+    padding: 12px 24px; /* Padding for buttons */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background 0.3s ease, transform 0.2s ease; /* Transition effects */
+}
+
+button:hover {
+    background: linear-gradient(45deg, #4CAF50, #34A853); /* Reverse gradient on hover */
+    transform: scale(1.05); /* Slightly increase size on hover */
+}
+
+button[type="reset"] {
+    background: #f44336; /* Red color for cancel button */
+}
+
+button[type="reset"]:hover {
+    background: #d32f2f; /* Darker red on hover */
+}
+
+/* Styling the navigation list */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+        /* Hover effects */
+        nav ul li a:hover {
+            background-color: #4CAF50; /* Green background on hover */
+            color: white;
+        }
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.benefits-box {
+    background-color: #f0f9ff; /* light blue background */
+    border: 2px solid #019e0e; /* blue border */
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.benefits-box ul {
+    list-style-type: none; /* Removes bullet points */
+    padding: 0;
+}
+
+.benefits-box li {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.benefits-box strong {
+    color: #000000; /* Darker blue for the headings */
+}
+
+h2 {
+    color: #34A853; /* Green */
+    font-size: 2em;
+}
+
+h3 {
+    color: #FFC107; /* Yellow */
+    font-size: 1.5em;
+}
+
+p {
+    margin: 15px 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* This centers it vertically and horizontally */
+}
+
+.cta-button {
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Green background */
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.register-button {
+    background: linear-gradient(45deg, #34A853, #ff6f61 ); /* Green gradient background */
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+}
+
+.register-button:hover {
+    background: linear-gradient(45deg, #4CAF50, #34A853); /* Reverse gradient on hover */
+    transform: scale(1.05); /* Slightly increases size on hover */
+}
+
+.register-button:active {
+    transform: scale(0.98); /* Button looks pressed when clicked */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.schedule-table th, .schedule-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.schedule-table th {
+    background-color: #3498db; /* Blue secondary color */
+    color: white;
+}
+
+.schedule-table td {
+    background-color: #f2f2f2;
+}
+
+footer {
+    background: linear-gradient(45deg, #ffcc00, #7c2480, #ff6f61); /* Gradient for a more dynamic look */
+    color: #ffffff;
+    padding: 50px 20px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Wraps content on smaller screens */
+    margin-bottom: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 0 20px;
+    min-width: 200px; /* Ensures sections are aligned nicely on smaller screens */
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #ffcc00; /* Bright color for section titles */
+}
+
+
+.footer-section button {
+    font-size: 1rem;
+    color: #f1f1f1;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 8px 0;
+}
+
+.footer-section ul li a {
+    color: #ffcc00; /* Bright color for links */
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+    color: #ffffff; /* Changes color on hover */
+}
+
+.subscribe-btn {
+    padding: 12px 20px; /* Add padding for better touch target */
+    border: none; /* Remove default border */
+    border-radius: 30px; /* Rounded corners for a modern look */
+    background: linear-gradient(45deg, #ff7e50, #ff6f61); /* Colorful gradient background */
+    color: white; /* White text color */
+    font-size: 18px; /* Increase font size for better readability */
+    font-weight: bold; /* Bold text */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background 0.3s ease, transform 0.2s ease; /* Smooth transition for hover effects */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Subtle shadow for depth */
+}
+
+.subscribe-btn:hover {
+    background: linear-gradient(45deg, #ff6f61, #ff7e50); /* Reverse gradient on hover */
+    transform: scale(1.05); /* Slightly grow on hover */
+}
+
+.subscribe-btn:focus {
+    outline: none; /* Remove default outline */
+    box-shadow: 0 0 5px rgba(255, 126, 80, 0.5); /* Glow effect on focus */
+}
+
+
+/* Button styling for action buttons in footer */
+.footer-section button {
+    background-color: #ffcc00;
+    color: #2d9c5e;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.footer-section button:hover {
+    background-color: #ffdd33;
+    color: #2d9c5e;
+}
+
+
+
+.back-to-top {
+    display: block;
+    text-align: center;
+    color: white;
+    background-color: #ff0000;
+    padding: 10px 20px;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    background-color
+
+    : #cc0000;
+}
+
+.back-to-top:hover {
+    background-color: #cc0000;
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+form {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form input[type="submit"] {
+    background: #34A853; /* Green */
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+form input[type="submit"]:hover {
+    background: #28a745; /* Darker Green */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .footer-bottom {
+        text-align: center;
+    }
+}

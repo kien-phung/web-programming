@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation Page</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <header>
+        <h1>Inquiry Form</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="program.html">Program Events</a></li>
+                <li><a href="general.html">General Information</a></li>
+                <li><a href="participation.html">Participation Info</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="inquiry.html">Inquiry Form</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+<div class="confirmation-container">
+    <h2>Thank You for Join Us!</h2>
+    <p><strong>Full Name:</strong> <span id="name"></span></p>
+    <p><strong>Email:</strong> <span id="email"></span></p>
+    <p><strong>Interested Event:</strong> <span id="event"></span></p>
+    <p><strong>To Join:</strong> <span id="join"></span></p>
+    <p><strong>Category of Enquiry:</strong> <span id="category"></span></p>
+    <p><strong>Detailed Enquiry:</strong> <span id="message"></span></p>
+</div>
+
+<script>
+    // Get URL parameters
+    const urlParams = new URLSearchParams(window.location.search);
+    document.getElementById('name').textContent = urlParams.get('name');
+    document.getElementById('email').textContent = urlParams.get('email');
+    document.getElementById('event').textContent = urlParams.get('event');
+
+    // Checkbox state
+    const join = urlParams.get('join') ? 'Yes' : 'No';
+    document.getElementById('join').textContent = join;
+
+    // Categories
+    const categories = [];
+    if (urlParams.getAll('category')) {
+        urlParams.getAll('category').forEach(cat => {
+            categories.push(cat);
+        });
+    }
+    document.getElementById('category').textContent = categories.join(', ') || 'None';
+
+    // Message
+    document.getElementById('message').textContent = urlParams.get('message') || 'No message provided.';
+</script>
+<footer>
+    <div class="footer-container">
+        <div class="footer-section contact">
+            <h3>Contact</h3>
+            <p><strong>BRITISH CHAMBER OF COMMERCE VIETNAM</strong></p>
+            <p>enquiries@britchamvn.com</p>
+            <p><strong>HANOI</strong></p>
+            <p>28A Tran Hung Dao, Hoan Kiem<br>+84 24 3633 0244</p>
+            <p><strong>HO CHI MINH CITY</strong></p>
+            <p>G/F 25 Le Duan, District 01<br>+84 28 3829 8430</p>
+        </div>
+
+        <div class="footer-section more">
+            <h3>More</h3>
+            <ul>
+                <li><a href="index.html">Membership</a></li>
+                <li><a href="program.html">Event Calendar</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms and Conditions</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+            <p>Subscribe to stay up to date with Vietnam’s charity latest news and events.</p>
+            <button class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+
+        <div class="footer-section social">
+            <h3>Connect on Social Media:</h3>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/britchamvietnamcharityfunrun/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/charityfunrun/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/i/flow/login?redirect_after_login=%2FTH96RUN" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-accreditation">
+            <p>Accredited by</p>
+            <img src="Image/7.BCC-Tax-Legal-Newsletter-2019-1.jpg" alt="British Chambers of Commerce">
+        </div>
+        <div class="footer-partner">
+            <p>Partner with</p>
+            <img src="Image/images.png" alt="Great Britain">
+        </div>
+        <p>Copyright © 2024 Charity Vietnam. All rights reserved.</p>
+    </div>
+
+    <a href="#top" class="back-to-top">BACK TO TOP</a>
+</footer>
+</body>
+</html>
